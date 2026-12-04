@@ -103,24 +103,24 @@ export default function LogosPage() {
             <span className="w-8 h-px bg-primary" />
             Initiatives & Leadership
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
             {initiatives.map((item, index) => (
               <div
                 key={index}
-                className="p-6 rounded-xl bg-card border border-border hover:border-primary/50 transition-all duration-300"
+                className="p-5 rounded-xl bg-card border border-border hover:border-primary/50 transition-all duration-300 flex flex-col h-full"
               >
-                <div className="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-bold mb-6">
+                <div className="w-11 h-11 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-bold mb-5 text-sm">
                   {item.logo}
                 </div>
-                <h3 className="text-xl font-bold mb-1">{item.role}</h3>
-                <p className="text-primary text-sm font-medium mb-4">{item.organization} · {item.period}</p>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-6">
+                <h3 className="text-lg font-bold mb-1 leading-snug">{item.role}</h3>
+                <p className="text-primary text-xs font-medium mb-4">{item.organization} · {item.period}</p>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-5">
                   {item.description}
                 </p>
-                <ul className="space-y-2">
+                <ul className="space-y-2 mt-auto">
                   {item.highlights.map((highlight, i) => (
                     <li key={i} className="text-xs text-muted-foreground flex items-start gap-2">
-                      <span className="text-primary mt-1">•</span>
+                      <span className="text-primary mt-0.5">•</span>
                       {highlight}
                     </li>
                   ))}
@@ -136,11 +136,11 @@ export default function LogosPage() {
             <span className="w-8 h-px bg-primary" />
             Events & Engagements
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="flex flex-col gap-4">
             {events.map((event, index) => (
               <div
                 key={index}
-                className="flex items-start gap-4 p-6 rounded-xl bg-card/50 border border-border"
+                className="flex flex-col sm:flex-row sm:items-start gap-4 p-6 rounded-xl bg-card/50 border border-border hover:border-primary/40 transition-colors"
               >
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2 mb-2">

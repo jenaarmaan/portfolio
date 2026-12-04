@@ -172,7 +172,7 @@ export function HeroSection() {
               whileHover={{ scale: 1.05, y: -4 }}
               className="text-center group cursor-pointer p-4 rounded-xl bg-card/20 border border-transparent hover:border-border hover:bg-card/50 transition-all duration-300"
             >
-              <p className="text-2xl sm:text-3xl font-bold text-foreground group-hover:text-primary transition-colors">15+</p>
+              <p className="text-2xl sm:text-3xl font-bold text-foreground group-hover:text-primary transition-colors">16+</p>
               <p className="text-sm">Projects Built</p>
             </motion.div>
             <div className="w-px h-12 bg-border align-self-center" />
@@ -180,7 +180,7 @@ export function HeroSection() {
               whileHover={{ scale: 1.05, y: -4 }}
               className="text-center group cursor-pointer p-4 rounded-xl bg-card/20 border border-transparent hover:border-border hover:bg-card/50 transition-all duration-300"
             >
-              <p className="text-2xl sm:text-3xl font-bold text-foreground group-hover:text-primary transition-colors">1+</p>
+              <p className="text-2xl sm:text-3xl font-bold text-foreground group-hover:text-primary transition-colors">2+</p>
               <p className="text-sm">Hackathons Won</p>
             </motion.div>
             <div className="w-px h-12 bg-border align-self-center" />

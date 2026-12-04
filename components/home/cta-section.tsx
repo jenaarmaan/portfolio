@@ -3,11 +3,11 @@ import Link from "next/link"
 export function CTASection() {
   const navLinks = [
     { name: "Opera", href: "/opera", description: "Projects & Systems" },
-    { name: "Cogito", href: "/cogito", description: "Research & Ideas" },
     { name: "Arena", href: "/arena", description: "Hackathons" },
+    { name: "Cogito", href: "/cogito", description: "Research & Ideas" },
     { name: "Quest", href: "/quest", description: "Challenges" },
     { name: "Allies", href: "/allies", description: "Experience" },
-    { name: "Arsenal", href: "/arsenal", description: "Skills & Tools" },
+    // { name: "Arsenal", href: "/arsenal", description: "Skills & Tools" },
     { name: "Logos", href: "/logos", description: "Blog & Insights" },
     { name: "Signal", href: "/signal", description: "Get in Touch" },
   ]

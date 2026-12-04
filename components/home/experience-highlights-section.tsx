@@ -3,22 +3,16 @@ import Link from "next/link"
 export function ExperienceHighlightsSection() {
   const experiences = [
     {
+      company: "Ada Lovelace Software Pvt. Ltd.",
+      role: "Quantum Machine Learning Intern",
+      period: "Apr 2026 - Aug 2026",
+      highlight: "Conducted quantum simulation experiments and contributed to AI-powered meteorological data analysis and scientific modelling.",
+    },
+    {
       company: "Infosys Springboard",
       role: "AI Intern",
       period: "Dec 2025 - Mar 2026",
       highlight: "Participating in intensive AI training focusing on advanced machine learning and industrial applications.",
-    },
-    {
-      company: "IBM | Edunet Foundation",
-      role: "ML Intern",
-      period: "Jun 2025 - Jul 2025",
-      highlight: "Deep dive into ML algorithms, model training, and AI ethics via the IBM SkillsBuild program.",
-    },
-    {
-      company: "Microsoft x SAP | Edunet",
-      role: "AI Intern",
-      period: "Mar 2025 - Apr 2025",
-      highlight: "Developed 'Arogya', an AI-powered medical diagnosis system using CNNs (ResNet 50, EfficientNet).",
     },
   ]
 

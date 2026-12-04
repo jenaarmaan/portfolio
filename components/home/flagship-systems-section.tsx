@@ -65,21 +65,27 @@ export function FlagshipSystemsSection() {
   const projects = [
     {
       title: "Unified E-Waste Management Platform (UEMP)",
-      description: "An intelligent digital system to streamline device lifecycle tracking and recycling, promoting a circular economy.",
-      tags: ["React", "Firebase", "Gemini AI", "Node.js"],
-      status: "Award-winning",
+      description:
+        "An AI-powered digital ecosystem tracking electronic products across their lifecycle to support circular economy compliance.",
+      tags: ["Next.js", "Firebase", "Gemini AI", "Node.js"],
+      status: "Completed",
+      href: "/opera/uemp",
     },
     {
-      title: "Govind",
-      description: "A localized inventory and resource management system for optimizing regional municipal asset allocation logs.",
-      tags: ["React", "JavaScript", "Node.js"],
-      status: "Public",
+      title: "GOVIND — Voice-Based AI Personal Assistant",
+      description:
+        "A voice-first personal assistant combining speech interaction, Gmail and Telegram workflows, and local PII privacy filtering.",
+      tags: ["React", "TypeScript", "Gemini AI", "MediaPipe"],
+      status: "Completed",
+      href: "/opera/govind",
     },
     {
-      title: "PII Detection & Redaction Tool",
-      description: "A secure, desktop-based Python application designed to automatically detect and redact sensitive Personally Identifiable Information (PII) from PDFs.",
-      tags: ["Python", "NLP", "PyMuPDF", "Data Privacy"],
-      status: "Public",
+      title: "ANVAY — Invoice Coordination Platform",
+      description:
+        "An email-native supplier–company invoice coordination platform with Gmail OAuth, persistent state tracking, and MCP automation.",
+      tags: ["TypeScript", "Node.js", "PostgreSQL", "MCP"],
+      status: "In Development",
+      href: "/opera/anvay",
     },
   ]
 
@@ -145,7 +151,7 @@ export function FlagshipSystemsSection() {
               variants={cardVariants}
             >
               <Link 
-                href="/opera"
+                href={project.href}
                 className="group block h-full flex flex-col justify-between"
               >
                 <div>

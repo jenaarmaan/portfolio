@@ -1,5 +1,6 @@
 import Link from "next/link"
 import type { Metadata } from "next"
+import { ResearchBannerCarousel } from "@/components/cogito/research-banner-carousel"
 
 export const metadata: Metadata = {
   title: "Cogito | Research & Ideas",
@@ -18,7 +19,7 @@ interface Publication {
 const publications: Publication[] = [
   {
     title: "AI-Powered Unified Platform for Sustainable E-Waste Management",
-    venue: "Patent Application (Indian Patent Act 1970)",
+    venue: "Published Patent Application (Indian Patent Act 1970)",
     authors: "Harihar Jeevan, Arya H. R., Armaan Samir Jena, Parinith R., Prof. Rumana Anjum, Dr. Madhu B. K.",
     abstract: "A unified digital system (Unified E-Waste Management Platform - UEMP) for full lifecycle traceability and management of electronic products using a secure QR-code-based optical tagging and authentication framework. The platform integrates React, Next.js, and ElectronJS frontends with secure backend services (Firebase, Firestore, Node.js APIs) and a Gemini AI module for intelligent analytics, chatbot capabilities, and automated regulatory compliance reporting across manufacturers, consumers, recyclers, and government regulators.",
     link: "https://drive.google.com/file/d/1p2Odjm3JEyGAP4rp8W_n6McJhJKBPLAD/view?usp=sharing",
@@ -67,7 +68,7 @@ export default function CogitoPage() {
     <div className="min-h-screen py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="mb-16">
+        <div className="mb-12">
           <p className="text-primary font-mono text-sm tracking-wider uppercase mb-4">Cogito</p>
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight mb-6">
             Research & Ideas
@@ -77,6 +78,9 @@ export default function CogitoPage() {
             Here you&apos;ll find my publications, current research interests, and future directions.
           </p>
         </div>
+
+        {/* Featured Patent & Research Paper Slideshow */}
+        <ResearchBannerCarousel />
 
         {/* Publications */}
         <section className="mb-20">

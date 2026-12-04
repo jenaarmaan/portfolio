@@ -7,6 +7,21 @@ export const metadata: Metadata = {
 
 const experiences = [
   {
+    company: "Ada Lovelace Software Pvt. Ltd.",
+    logo: "AL",
+    role: "Quantum Machine Learning Intern",
+    type: "Internship",
+    period: "Apr 2026 - Aug 2026",
+    description: "An interdisciplinary internship focused on Artificial Intelligence, Quantum Computing, and scientific applications, combining quantum simulation experiments with AI-powered meteorological analysis.",
+    responsibilities: [
+      "Studied foundational Quantum Computing and Quantum Machine Learning approaches for computational problem-solving",
+      "Conducted quantum simulation experiments to explore quantum circuits and computational models",
+      "Investigated the application of AI and computational modelling to scientific prediction and real-world research problems."
+    ],
+    technologies: ["Quantum Machine Learning", "Quantum Simulation", "Agentic AI"],
+    impact: "Gained interdisciplinary exposure to Quantum Machine Learning, AI-driven scientific research, and computational simulations for complex environmental applications.",
+  },
+  {
     company: "Infosys Springboard",
     logo: "IS",
     role: "AI Intern",
@@ -78,7 +93,7 @@ export default function AlliesPage() {
             Experience
           </h1>
           <p className="text-muted-foreground text-lg max-w-3xl leading-relaxed">
-            My professional journey through internships, full-time roles, and research positions. 
+            My professional journey through internships, full-time roles, and research positions.
             Each experience has shaped my approach to building intelligent systems.
           </p>
         </div>
@@ -88,7 +103,7 @@ export default function AlliesPage() {
           <h2 className="text-2xl font-bold mb-8">Work Experience</h2>
           <div className="space-y-8">
             {experiences.map((exp, index) => (
-              <article 
+              <article
                 key={index}
                 className="relative p-8 rounded-2xl bg-card border border-border"
               >
@@ -98,24 +113,28 @@ export default function AlliesPage() {
                       {exp.logo}
                     </div>
                   </div>
-                  
+
                   <div className="flex-1">
                     <div className="flex flex-wrap items-center gap-3 mb-2">
                       <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-secondary text-secondary-foreground">
                         {exp.type}
                       </span>
                       <span className="text-sm font-mono text-muted-foreground">{exp.period}</span>
-                      <span className="text-sm text-muted-foreground">·</span>
-                      <span className="text-sm text-muted-foreground">{exp.location}</span>
+                      {"location" in exp && exp.location && (
+                        <>
+                          <span className="text-sm text-muted-foreground">·</span>
+                          <span className="text-sm text-muted-foreground">{exp.location}</span>
+                        </>
+                      )}
                     </div>
-                    
+
                     <h3 className="text-xl font-bold mb-1">{exp.company}</h3>
                     <p className="text-primary font-medium mb-4">{exp.role}</p>
-                    
+
                     <p className="text-muted-foreground leading-relaxed mb-6">
                       {exp.description}
                     </p>
-                    
+
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
                       <div>
                         <h4 className="text-sm font-semibold mb-3">Responsibilities</h4>
@@ -131,11 +150,11 @@ export default function AlliesPage() {
                       <div>
                         <h4 className="text-sm font-semibold mb-3">Impact</h4>
                         <p className="text-sm text-muted-foreground">{exp.impact}</p>
-                        
+
                         <h4 className="text-sm font-semibold mb-3 mt-4">Technologies</h4>
                         <div className="flex flex-wrap gap-2">
                           {exp.technologies.map((tech) => (
-                            <span 
+                            <span
                               key={tech}
                               className="text-xs px-2 py-1 rounded bg-secondary text-secondary-foreground"
                             >
@@ -155,16 +174,16 @@ export default function AlliesPage() {
         {/* Education */}
         <section>
           <h2 className="text-2xl font-bold mb-8">Education</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="space-y-8">
             {education.map((edu, index) => (
-              <div 
+              <div
                 key={index}
-                className="p-6 rounded-xl bg-card border border-border"
+                className="p-8 rounded-2xl bg-card border border-border"
               >
                 <p className="text-sm font-mono text-muted-foreground mb-2">{edu.period}</p>
-                <h3 className="text-lg font-bold mb-1">{edu.institution}</h3>
-                <p className="text-primary text-sm mb-4">{edu.degree}</p>
-                <ul className="space-y-1">
+                <h3 className="text-xl font-bold mb-1">{edu.institution}</h3>
+                <p className="text-primary font-medium mb-4">{edu.degree}</p>
+                <ul className="space-y-2">
                   {edu.highlights.map((highlight, i) => (
                     <li key={i} className="text-sm text-muted-foreground flex items-center gap-2">
                       <span className="text-primary">•</span>

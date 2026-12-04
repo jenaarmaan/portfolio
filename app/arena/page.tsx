@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { AchievementBannerCarousel } from "@/components/arena/achievement-banner-carousel"
 
 export const metadata: Metadata = {
   title: "Arena | Competitions",
@@ -47,7 +48,7 @@ const competitions = [
     date: "2024",
     location: "PES University, Bangalore",
     activity: "PES University Hackathon",
-    description: "Secured the 1st Runner-Up (2nd Place) position in an intense 24-hour sprint. Developed 'FinAura', ideating and building high-impact tech solutions under pressure while competing against talented teams.",
+    description: "Secured the 1st Runner-Up (2nd Place) position in an intense 24-hour sprint. Developed the 'PII Detection & Redaction Tool', ideating and building privacy-preserving tech solutions under pressure while competing against talented teams.",
     result: "1st Runner-Up",
     achievement: "Award Winner",
     participants: ["Armaan (Me)", "Harihar Jeevan", "Arya Gowda", "Parinith R"],
@@ -121,7 +122,7 @@ export default function ArenaPage() {
     <div className="min-h-screen py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="mb-16">
+        <div className="mb-12">
           <p className="text-primary font-mono text-sm tracking-wider uppercase mb-4">Arena</p>
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight mb-6">
             Competitions
@@ -131,6 +132,9 @@ export default function ArenaPage() {
             festivals, this is a record of my participation and achievements in the competitive tech landscape.
           </p>
         </div>
+
+        {/* Featured Achievements Slideshow Banner */}
+        <AchievementBannerCarousel />
 
         {/* Timeline */}
         <div className="space-y-8">

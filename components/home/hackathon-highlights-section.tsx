@@ -70,7 +70,7 @@ export function HackathonHighlightsSection() {
     },
     {
       name: "KodiKon 4.0",
-      project: "FinAura — Personal Finance Platform",
+      project: "PII Detection & Redaction Tool",
       result: "1st Runner-Up",
     },
     {
